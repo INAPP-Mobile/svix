@@ -5,7 +5,7 @@ call, and Svix delivers signed webhooks to your customers'
 endpoints with automatic retries, delivery attempts, and replay —
 self-hosted, so event payloads never leave your infrastructure.
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/svix?utm_campaign=svix)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/svix-1?utm_campaign=svix)
 
 ![Svix API docs](assets/docs.png)
 

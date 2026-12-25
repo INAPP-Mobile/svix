@@ -1,6 +1,6 @@
 # Deploy and Host
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/svix?utm_campaign=svix)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/svix-1?utm_campaign=svix)
 
 ![Svix API docs](https://raw.githubusercontent.com/INAPP-Mobile/svix/main/assets/docs.png)
 
